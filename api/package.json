@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "DEBUG=express:* nodemon index.js",
-    "start": "node index.js"
+    "dev": "node init && DEBUG=express:* nodemon index.js",
+    "start": "node init && node index.js"
   },
   "keywords": [],
   "author": "",
